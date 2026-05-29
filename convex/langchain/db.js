@@ -1,0 +1,1 @@
+// Convex database utilities for embeddings
